@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Blessin – Frontend Developer. Building delightful web experiences with modern HTML, CSS, and JavaScript." />
+  <title>Blessin | Frontend Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">BLESSIN</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero"   class="nav-link active">Home</a></li>
+        <li><a href="#about"  class="nav-link">About</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero">
+    <div class="hero-glow hero-glow-1"></div>
+    <div class="hero-glow hero-glow-2"></div>
+
+    <!-- Social sidebar -->
+    <div class="hero-social">
+      <a href="https://github.com/Blesssin" aria-label="GitHub"><i class="fab fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/blessinv/" aria-label="LinkedIn" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+      <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+      <a href="#" aria-label="Dribbble"><i class="fab fa-dribbble"></i></a>
+      <div class="social-line"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-text reveal-up">
+        <span class="hero-badge">Hello, It's Me</span>
+        <h1 class="hero-heading">
+          <span class="name-gradient">Blessin</span>
+        </h1>
+        <p class="hero-role">And I'm a Frontend Developer</p>
+        <p class="hero-desc">Building delightful web experiences with modern HTML, CSS, and JavaScript. I specialize in turning complex problems into intuitive, beautiful solutions.</p>
+        <div class="hero-cta">
+          <a href="#contact" class="btn btn-primary"><i class="fa-solid fa-envelope"></i> Hire Me</a>
+          <a href="assets/images/blessin-cv.pdf" class="btn btn-outline" download><i class="fa-solid fa-download"></i> Download CV</a>
+        </div>
+      </div>
+
+      <div class="hero-image-wrap reveal-up">
+        <div class="hero-img-glow"></div>
+        <div class="hero-img-ring"></div>
+        <img src="assets/images/blessin.jpeg" alt="Blessin – Frontend Developer" class="hero-img floating" />
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-indicator" aria-label="Scroll down">
+      <span class="scroll-dot"></span>
+    </a>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">Who I Am</span>
+        <h2 class="section-title">About <span class="gold">Me</span></h2>
+        <div class="title-line"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-img-col reveal-left">
+          <div class="about-img-frame">
+            <img src="assets/images/blessin.jpeg" alt="About Blessin" />
+            <div class="about-img-badge">
+              <span class="badge-num">5+</span>
+              <span class="badge-text">Years<br/>Experience</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-text-col reveal-right">
+          <h3 class="about-subtitle">I'm Blessin, a passionate <span class="gold">Frontend Developer</span></h3>
+          <p>I'm a passionate Frontend Developer crafting modern, responsive, and user-centric digital experiences. I specialize in turning complex problems into intuitive, beautiful solutions.</p>
+          <p>Building delightful web experiences with modern HTML, CSS, and JavaScript. I focus on creating clean, efficient code that delivers exceptional user experiences.</p>
+          <div class="about-stats">
+            <div class="stat-item">
+              <span class="stat-num gold">10+</span>
+              <span class="stat-label">Projects<br/>Completed</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num gold">5+</span>
+              <span class="stat-label">Happy<br/>Clients</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num gold">2+</span>
+              <span class="stat-label">Years<br/>Experience</span>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-primary">Get In Touch <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES ========== -->
+  <section class="section services" id="services">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">What I Offer</span>
+        <h2 class="section-title">Our <span class="gold">AI-Powered Services</span></h2>
+        <div class="title-line"></div>
+      </div>
+      <div class="services-grid">
+        <div class="service-card reveal-up" style="--delay:0.0s">
+          <div class="service-icon"><i class="fas fa-code"></i></div>
+          <h3 class="service-title">Intelligent Web Development</h3>
+          <p class="service-desc">Build responsive, AI-optimized websites with cutting-edge frameworks and machine learning integration.</p>
+          <a href="#" class="service-link">Explore AI Solutions <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card reveal-up" style="--delay:0.1s">
+          <div class="service-icon"><i class="fas fa-network-wired"></i></div>
+          <h3 class="service-title">Network Intelligence</h3>
+          <p class="service-desc">AI-driven network optimization, security protocols, and predictive performance monitoring.</p>
+          <a href="#" class="service-link">View Network AI <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card reveal-up" style="--delay:0.2s">
+          <div class="service-icon"><i class="fas fa-users"></i></div>
+          <h3 class="service-title">Smart Collaboration</h3>
+          <p class="service-desc">AI-powered project management with automated workflows and intelligent team coordination.</p>
+          <a href="#" class="service-link">Start Collaboration <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS ========== -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">What I Know</span>
+        <h2 class="section-title">My <span class="gold">Skills</span></h2>
+        <div class="title-line"></div>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card reveal-up" style="--delay:0.0s">
+          <div class="skill-icon"><i class="fab fa-html5"></i></div>
+          <span class="skill-name">HTML5</span>
+          <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+        </div>
+        <div class="skill-card reveal-up" style="--delay:0.1s">
+          <div class="skill-icon"><i class="fab fa-css3-alt"></i></div>
+          <span class="skill-name">CSS3</span>
+          <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+        </div>
+        <div class="skill-card reveal-up" style="--delay:0.2s">
+          <div class="skill-icon"><i class="fab fa-js"></i></div>
+          <span class="skill-name">JavaScript</span>
+          <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+        </div>
+        <div class="skill-card reveal-up" style="--delay:0.3s">
+          <div class="skill-icon"><i class="fab fa-react"></i></div>
+          <span class="skill-name">React</span>
+          <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+        </div>
+        <div class="skill-card reveal-up" style="--delay:0.4s">
+          <div class="skill-icon"><i class="fab fa-node-js"></i></div>
+          <span class="skill-name">Node.js</span>
+          <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+        </div>
+        <div class="skill-card reveal-up" style="--delay:0.5s">
+          <div class="skill-icon"><i class="fas fa-database"></i></div>
+          <span class="skill-name">MySQL</span>
+          <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+        </div>
+        <div class="skill-card reveal-up" style="--delay:0.6s">
+          <div class="skill-icon"><i class="fab fa-python"></i></div>
+          <span class="skill-name">Python</span>
+          <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+        </div>
+        <div class="skill-card reveal-up" style="--delay:0.7s">
+          <div class="skill-icon"><i class="fab fa-aws"></i></div>
+          <span class="skill-name">AWS</span>
+          <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title">Contact <span class="gold">Me</span></h2>
+        <div class="title-line"></div>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <p class="contact-intro">Have a project in mind? Let's create something amazing together.</p>
+          <div class="contact-cards">
+            <div class="contact-card">
+              <div class="cc-icon"><i class="fas fa-envelope"></i></div>
+              <div><strong>Email</strong><span>blessinblessin181@gmail.com</span></div>
+            </div>
+            <div class="contact-card">
+              <div class="cc-icon"><i class="fas fa-phone"></i></div>
+              <div><strong>Phone</strong><span>+91 8903683799</span></div>
+            </div>
+            <div class="contact-card">
+              <div class="cc-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div><strong>Location</strong><span>Nagercoil, India</span></div>
+            </div>
+          </div>
+          <div class="contact-socials">
+            <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/blessinv/" aria-label="LinkedIn" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+            <a href="#" aria-label="Dribbble"><i class="fab fa-dribbble"></i></a>
+          </div>
+        </div>
+        <form class="contact-form reveal-right" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">First Name</label>
+              <input type="text" id="fname" name="fname" placeholder="John" required />
+            </div>
+            <div class="form-group">
+              <label for="lname">Last Name</label>
+              <input type="text" id="lname" name="lname" placeholder="Doe" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="john@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Project Inquiry" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+          <div class="form-success" id="formSuccess">
+            <i class="fas fa-check-circle"></i> Message sent! I'll get back to you soon.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-line"></div>
+    <div class="container footer-inner">
+      <p class="footer-logo">BLESSIN</p>
+      <p class="footer-text">Connect With Me <span class="gold">✦</span> Crafted with passion</p>
+      <div class="footer-socials">
+        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/blessinv/" aria-label="LinkedIn" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+      </div>
+    </div>
+    <p class="footer-copy">Copyright © 2026 by blessin | All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
